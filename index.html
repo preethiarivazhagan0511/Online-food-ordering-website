@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Food Ordering</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff0dc;
+      text-align: center;
+    }
+
+    header {
+      background-color: orange;
+      color: white;
+      padding: 10px;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .food {
+      background-color: white;
+      width: 210px;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px gray;
+    }
+
+    .food img {
+      width: 190px;
+      height: 138px;
+      object-fit: cover;
+    }
+
+    button {
+      background-color: green;
+      color: white;
+      border: none;
+      padding: 10px 12px;
+      cursor: pointer;
+    }
+
+    footer {
+      background-color: orange;
+      color: white;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🍔 Online Food Ordering</h1>
+  </header>
+
+  <h2>Welcome to Food World!</h2>
+  <p>Order your favourite food online.</p>
+
+  <div class="menu">
+
+    <div class="food">
+      <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd" alt="Burger">
+      <h3>Burger</h3>
+      <p>Price: ₹100</p>
+      <button onclick="order('Burger')">Order Now</button>
+    </div>
+
+    <div class="food">
+      <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591" alt="Pizza">
+      <h3>Pizza</h3>
+      <p>Price: ₹200</p>
+      <button onclick="order('Pizza')">Order Now</button>
+    </div>
+
+    <div class="food">
+      <img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624" alt="Noodles">
+      <h3>Noodles</h3>
+      <p>Price: ₹120</p>
+      <button onclick="order('Noodles')">Order Now</button>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>Contact: foodworld@gmail.com</p>
+    <p>© 2026 Food World</p>
+  </footer>
+
+  <script>
+    function order(food) {
+      alert("You ordered " + food + " successfully!");
+    }
+  </script>
+
+</body>
+</html>
